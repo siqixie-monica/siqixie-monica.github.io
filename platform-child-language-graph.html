@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="全景式儿童语言发展图数据库与检索问答系统详情：多智能体架构、知识图谱、GraphRAG、Cypher 查询和语言发展推理。" data-i18n="graph.meta.description" data-i18n-attr="content">
+    <title data-i18n="graph.page.title">全景式儿童语言发展图数据库与检索问答系统 | 谢思琦</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="主导航" data-i18n="nav.aria" data-i18n-attr="aria-label">
+        <a class="brand" href="index.html#top" data-i18n="top">谢思琦 | 个人主页</a>
+        <div class="nav-links">
+          <a href="index.html#research" data-i18n="nav.research">研究方向</a>
+          <a href="index.html#platforms" data-i18n="nav.platforms">平台开发</a>
+          <a href="index.html#publications" data-i18n="nav.publications">主要成果</a>
+          <a href="index.html#projects" data-i18n="nav.projects">科研项目</a>
+          <a href="index.html#education" data-i18n="nav.education">教育背景</a>
+          <a href="index.html#contact" data-i18n="nav.contact">联系</a>
+          <div class="lang-switch" role="group" aria-label="语言切换" data-i18n="lang.aria" data-i18n-attr="aria-label">
+            <button type="button" class="lang-btn is-active" data-lang="zh-CN" aria-pressed="true">中</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="detail-main">
+      <section class="detail-hero">
+        <a class="back-link" href="index.html#platforms" data-i18n="detail.back">返回平台开发</a>
+        <div class="detail-hero-grid">
+          <div>
+            <p class="eyebrow">Knowledge Graph · LLM · GraphRAG · Neo4j</p>
+            <h1 data-i18n="graph.hero.title">全景式儿童语言发展图数据库与检索问答系统</h1>
+            <p class="lead" data-i18n="graph.hero.lead">
+              系统面向儿童语言发展长期追踪数据，将日记文本转化为结构化知识图谱，并结合大语言模型完成自然语言问题理解、Cypher 查询生成、图谱检索和推理式回答。它试图解决传统关键词检索无法处理语义关系、发展轨迹和多维关联的问题。
+            </p>
+            <div class="hero-focus" aria-label="系统关键词" data-i18n="graph.focus.aria" data-i18n-attr="aria-label">
+              <span data-i18n="graph.focus.1">儿童语言发展</span>
+              <span data-i18n="graph.focus.2">知识图谱</span>
+              <span data-i18n="graph.focus.3">多智能体</span>
+              <span data-i18n="graph.focus.4">智能问答</span>
+            </div>
+          </div>
+          <figure class="detail-hero-image">
+            <img src="assets/images/platforms/child-graph-29.png" alt="儿童语言发展图数据库检索结果图谱界面" data-i18n="graph.hero.image.alt" data-i18n-attr="alt">
+            <figcaption data-i18n="graph.hero.caption">检索结果图谱：将日记、参与者、场景、序列与原子信息组织为可交互的关系网络。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="detail-band">
+        <div class="detail-grid">
+          <article class="detail-info">
+            <h2 data-i18n="graph.info.1.title">研究问题</h2>
+            <p data-i18n="graph.info.1.desc">传统语料库检索通常依赖关键词或正则表达式，难以回答“某种能力何时出现”“情绪与行为如何关联”等发展性问题。</p>
+          </article>
+          <article class="detail-info">
+            <h2 data-i18n="graph.info.2.title">系统思路</h2>
+            <p data-i18n="graph.info.2.desc">先把原始日记进行结构化分解和原子化分析，再重组为知识图谱，最后通过 LLM 与 GraphRAG 支持自然语言问答。</p>
+          </article>
+          <article class="detail-info">
+            <h2 data-i18n="graph.info.3.title">应用方向</h2>
+            <p data-i18n="graph.info.3.desc">服务儿童语言发展研究、个体发展轨迹追踪、语言能力测评、临床筛查和早期干预工具设计。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="detail-band">
+        <div class="detail-copy">
+          <p class="eyebrow">Architecture</p>
+          <h2 data-i18n="graph.arch.title">从静态日记到可计算图谱</h2>
+          <p data-i18n="graph.arch.desc">系统把儿童语言发展记录拆解为细粒度信息单元，并保留时间、人物、场景和原文位置等上下文。通过图数据库，研究者不仅能找句子，还能追踪人物关系、互动对象、言语行为、情绪状态和发展里程碑之间的连接。</p>
+        </div>
+        <ol class="detail-flow">
+          <li><strong data-i18n="graph.flow.1.title">信息抽取</strong><span data-i18n="graph.flow.1.desc">从原始日记文本抽取元信息、场景、序列、言语、行为和情绪。</span></li>
+          <li><strong data-i18n="graph.flow.2.title">序列索引</strong><span data-i18n="graph.flow.2.desc">建立场景和序列层级，记录参与者、对象、行号范围和原文锚点。</span></li>
+          <li><strong data-i18n="graph.flow.3.title">原子分析</strong><span data-i18n="graph.flow.3.desc">完成语言、行为、情绪、发展四个维度的细粒度标注。</span></li>
+          <li><strong data-i18n="graph.flow.4.title">图谱问答</strong><span data-i18n="graph.flow.4.desc">导入 Neo4j 后，将自然语言问题转为 Cypher 查询并组织答案。</span></li>
+        </ol>
+      </section>
+
+      <section class="detail-band">
+        <div class="detail-copy">
+          <p class="eyebrow">Agents</p>
+          <h2 data-i18n="graph.agents.title">多智能体处理链</h2>
+        </div>
+        <div class="module-list">
+          <article>
+            <h3 data-i18n="graph.agent.1.title">信息抽取智能体</h3>
+            <p data-i18n="graph.agent.1.desc">将日记文本拆分为结构化 JSON，抽取场景、参与者、序列、言语内容、行为描述和情绪状态。</p>
+          </article>
+          <article>
+            <h3 data-i18n="graph.agent.2.title">序列索引智能体</h3>
+            <p data-i18n="graph.agent.2.desc">构建层级索引和关系网络，支持从日记到场景、从场景到序列、从序列到原子节点的追踪。</p>
+          </article>
+          <article>
+            <h3 data-i18n="graph.agent.3.title">原子化分析智能体</h3>
+            <p data-i18n="graph.agent.3.desc">围绕语言分析、行为识别、情绪状态和发展评估四个维度生成可检索、可统计的结构化信息。</p>
+          </article>
+          <article>
+            <h3 data-i18n="graph.agent.4.title">图谱构建与问答智能体</h3>
+            <p data-i18n="graph.agent.4.desc">完成 JSON 到 Neo4j 的图谱构建，并根据自然语言问题生成查询意图、Cypher 语句和自然语言答案。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="detail-band">
+        <div class="detail-copy">
+          <p class="eyebrow">Data Model</p>
+          <h2 data-i18n="graph.model.title">实体与关系设计</h2>
+          <p data-i18n="graph.model.desc">系统建模的实体包括日记、参与者、场景、序列、言语、行为、情感和发展阶段。关系类型覆盖包含关系、参与关系、说话对象、行为对象、情绪表达、时序关系、因果关系、互动关系和文本锚点，从而让儿童语言发展数据具备跨维度检索和推理能力。</p>
+        </div>
+        <figure class="wide-screen">
+          <img src="assets/images/platforms/child-graph-20.png" alt="Neo4j图数据库示意图" data-i18n="graph.model.image.alt" data-i18n-attr="alt">
+          <figcaption data-i18n="graph.model.caption">系统支持将日记中的场景、序列和原子信息转化为结构化数据，从而构建图数据库。</figcaption>
+        </figure>
+        <!-- <figure class="wide-screen">
+          <img src="assets/images/platforms/child-graph-36.png" alt="儿童语言发展问答系统生成的研究报告界面" data-i18n="graph.model.image.alt" data-i18n-attr="alt">
+          <figcaption data-i18n="graph.model.caption">认知推理模式可以在图谱检索结果基础上生成面向研究问题的结构化分析报告。</figcaption>
+        </figure> -->
+      </section>
+
+      <section class="detail-band">
+        <div class="detail-copy">
+          <p class="eyebrow">Screenshots</p>
+          <h2 data-i18n="graph.screens.title">检索与问答展示</h2>
+        </div>
+        <div class="screen-grid">
+          <figure class="screen-card">
+            <img src="assets/images/platforms/child-graph-27.png" alt="精准检索引擎界面" data-i18n="graph.screen.1.alt" data-i18n-attr="alt">
+            <figcaption data-i18n="graph.screen.1.caption">精准检索模式支持用自然语言辅助生成查询参数，再执行结构化检索。</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/images/platforms/child-graph-29.png" alt="检索结果图谱界面" data-i18n="graph.screen.2.alt" data-i18n-attr="alt">
+            <figcaption data-i18n="graph.screen.2.caption">结果图谱把匹配节点、上下文序列和相关日记记录组织为可视化网络。</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/images/platforms/child-graph-35.png" alt="认知推理问答界面" data-i18n="graph.screen.3.alt" data-i18n-attr="alt">
+            <figcaption data-i18n="graph.screen.3.caption">认知推理模式支持回答“什么时候会翻身”等发展时间点问题，并引用日记证据。</figcaption>
+          </figure>
+          <figure class="screen-card">
+            <img src="assets/images/platforms/child-graph-36.png" alt="儿童语言发展系统结构化数据展示" data-i18n="graph.screen.4.alt" data-i18n-attr="alt">
+            <figcaption data-i18n="graph.screen.4.caption">认知推理模式可以在图谱检索结果基础上生成面向研究问题的结构化分析报告。</figcaption>
+          </figure>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Siqi Xie. Built for GitHub Pages.</p>
+    </footer>
+    <script src="assets/js/i18n.js"></script>
+  </body>
+</html>

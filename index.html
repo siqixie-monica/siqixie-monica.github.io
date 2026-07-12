@@ -13,7 +13,8 @@
         <a class="brand" href="#top" data-i18n="top">谢思琦 | 个人主页</a>
         <div class="nav-links">
           <a href="#research" data-i18n="nav.research">研究方向</a>
-          <a href="#publications" data-i18n="nav.publications">主要成果</a>
+          <a href="#platforms" data-i18n="nav.platforms">平台开发</a>
+          <a href="#publications" data-i18n="nav.publications">论文成果</a>
           <a href="#projects" data-i18n="nav.projects">科研项目</a>
           <a href="#education" data-i18n="nav.education">教育背景</a>
           <a href="#contact" data-i18n="nav.contact">联系</a>
@@ -31,13 +32,22 @@
           <p class="eyebrow">Ph.D. in Linguistics and Applied Linguistics</p>
           <h1>谢思琦</h1>
           <p class="lead" data-i18n="hero.lead">
-            文学博士（语言学及应用语言学方向），毕业于华中师范大学语言与语言教育研究中心，师从李宇明教授，博士论文围绕儿童语料库数字生态系统展开研究。博士就读期间赴比利时鲁汶大学联合培养，师从Geert Brône教授，研究方向为人机交互、多模态话语分析。目前重点关注儿童语料库建设、儿童与语言智能产品交互、儿童语言发展与教育与多模态话语分析。硕士毕业于北京师范大学汉语国际教育专业，师从杨泉教授，研究方向为计算语言学、语料库语言学、计算机辅助语言教学，主要关注如何对结构歧义进行自动消歧。在此之前，于南京师范大学汉语国际教育专业获得了文学学士学位。
+            文学博士（语言学及应用语言学方向），毕业于华中师范大学语言与语言教育研究中心，师从李宇明教授，博士论文围绕儿童语料库数字生态系统展开研究。期间赴比利时鲁汶大学联合培养，合作导师为Geert Brône教授，研究方向为人机交互、多模态话语分析。目前重点关注儿童语料库建设、多模态视角下的儿童与语言智能产品交互、儿童语言发展与教育。硕士毕业于北京师范大学汉语国际教育专业，师从杨泉教授，研究方向为计算语言学、语料库语言学、计算机辅助语言教学。在此之前，于南京师范大学汉语国际教育专业获得了文学学士学位。
           </p>
           <div class="hero-focus" aria-label="主要研究方向" data-i18n="hero.focus.aria" data-i18n-attr="aria-label">
             <span data-i18n="hero.focus.nlp">自然语言处理</span>
             <span data-i18n="hero.focus.hci">人机交互</span>
             <span data-i18n="hero.focus.child">儿童语言教育</span>
             <span data-i18n="hero.focus.multimodal">多模态话语分析</span>
+          </div>
+          <div class="skill-tags" aria-label="技能标签" data-i18n="hero.skills.aria" data-i18n-attr="aria-label">
+            <span data-i18n="hero.skill.python">Python</span>
+            <span data-i18n="hero.skill.llm">LLM 微调</span>
+            <span data-i18n="hero.skill.rag">RAG</span>
+            <span data-i18n="hero.skill.agent">Agent 应用开发</span>
+            <span data-i18n="hero.skill.annotation">标注体系构建</span>
+            <span data-i18n="hero.skill.synthetic">数据合成</span>
+            <span data-i18n="hero.skill.quality">数据质量评估</span>
           </div>
           <div class="actions">
             <a class="button primary" href="#publications" data-i18n="hero.viewPubs">查看学术成果</a>
@@ -129,6 +139,58 @@
             <p data-i18n="research.4.desc">
               分析儿童、成人与社交机器人三方互动中的立场建构、情境适应与主体间协同，并延伸至国际中文教育数字化研究。
             </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="platforms">
+        <div class="section-heading platform-heading">
+          <p class="eyebrow">Platform Development</p>
+          <h2 data-i18n="platforms.title">平台开发</h2>
+          <p data-i18n="platforms.intro">围绕儿童语料库数字生态系统建设，开发面向多模态语料管理、智能标注、知识图谱构建与自然语言问答的研究平台。</p>
+        </div>
+        <div class="platform-list">
+          <article class="platform-card">
+            <a class="platform-cover" href="platform-corpusflow.html" aria-label="查看 CorpusFlow 多模态语料标注与管理平台详情">
+              <img src="assets/images/platforms/corpusflow-09.png" alt="CorpusFlow 多层级视频标注界面">
+            </a>
+            <div class="platform-card-head">
+              <p class="tag" data-i18n="platform.1.tag">多模态语料平台</p>
+              <h3><a href="platform-corpusflow.html" data-i18n="platform.1.title">CorpusFlow 多模态语料标注与管理平台</a></h3>
+              <p class="meta" data-i18n="platform.1.meta">ELAN兼容 · AI辅助 · 可视化检索分析</p>
+            </div>
+            <p data-i18n="platform.1.desc">
+              平台定位为多模态研究的智能基础设施，整合项目管理、资源管理、标注工具、检索统计、团队协作和社区论坛，支持研究者在同一工作流中完成多模态数据管理、AI辅助标注与分析、原位分析与协同讨论。
+            </p>
+            <div class="platform-features" aria-label="CorpusFlow 核心功能" data-i18n="platform.1.features.aria" data-i18n-attr="aria-label">
+              <span data-i18n="platform.1.feature.1">视频/音频/图像/文档资源管理</span>
+              <span data-i18n="platform.1.feature.2">多层级时间轴与图谱标注</span>
+              <span data-i18n="platform.1.feature.3">AI 辅助标注与人工修正回流</span>
+              <span data-i18n="platform.1.feature.4">共现分析、统计检验与 20+ 图表</span>
+              <span data-i18n="platform.1.feature.5">ELAN / CSV / JSON / HTML 导入导出</span>
+            </div>
+            <a class="text-link" href="platform-corpusflow.html" data-i18n="platform.1.detail">查看详情</a>
+          </article>
+          <article class="platform-card">
+            <a class="platform-cover" href="platform-child-language-graph.html" aria-label="查看全景式儿童语言发展图数据库与检索问答系统详情">
+              <img src="assets/images/platforms/child-graph-29.png" alt="儿童语言发展图数据库检索结果图谱界面">
+            </a>
+            <div class="platform-card-head">
+              <p class="tag" data-i18n="platform.2.tag">图数据库与问答系统</p>
+              <h3><a href="platform-child-language-graph.html" data-i18n="platform.2.title">全景式儿童语言发展图数据库与检索问答系统</a></h3>
+              <p class="meta" data-i18n="platform.2.meta">知识图谱 · LLM · GraphRAG · Neo4j</p>
+            </div>
+            <p data-i18n="platform.2.desc">
+              系统将儿童语言日记从静态文本转化为可计算的图数据库，通过多智能体架构完成信息抽取、序列索引、原子化分析、格式转换、图谱构建和人物消歧，支持研究者以自然语言提出复杂发展问题并获得结构化答案。
+            </p>
+            <div class="platform-features" aria-label="儿童语言发展系统核心功能" data-i18n="platform.2.features.aria" data-i18n-attr="aria-label">
+              <span data-i18n="platform.2.feature.1">言语、行为、情绪、发展四维原子化分析</span>
+              <span data-i18n="platform.2.feature.2">日记、参与者、场景、序列等实体建模</span>
+              <span data-i18n="platform.2.feature.3">结构、参与、时序、因果和互动关系抽取</span>
+              <span data-i18n="platform.2.feature.4">自然语言问题到 Cypher 查询生成</span>
+              <span data-i18n="platform.2.feature.5">面向语言发展轨迹的智能检索与推理</span>
+            </div>
+            <a class="text-link" href="platform-child-language-graph.html" data-i18n="platform.2.detail">查看详情</a>
           </article>
         </div>
       </section>
