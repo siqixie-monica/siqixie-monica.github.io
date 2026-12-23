@@ -10,13 +10,13 @@
       "nav.aria": "主导航",
       "nav.research": "研究方向",
       "nav.platforms": "平台开发",
-      "nav.publications": "主要成果",
+      "nav.publications": "论文成果",
       "nav.projects": "科研项目",
       "nav.education": "教育背景",
       "nav.contact": "联系",
       "lang.aria": "语言切换",
       "hero.lead":
-        "文学博士（语言学及应用语言学方向），毕业于华中师范大学语言与语言教育研究中心，师从李宇明教授，博士论文围绕儿童语料库数字生态系统展开研究。期间赴比利时鲁汶大学联合培养，合作导师为Geert Brône教授，研究方向为人机交互、多模态话语分析。目前重点关注儿童语料库建设、多模态视角下的儿童与语言智能产品交互、儿童语言发展与教育。硕士毕业于北京师范大学汉语国际教育专业，师从杨泉教授，研究方向为计算语言学、语料库语言学、计算机辅助语言教学。本科毕业于南京师范大学汉语国际教育专业，获文学学士学位。",
+        "现为中国矿业大学人文与艺术学院讲师（准聘副教授），文学博士（语言学及应用语言学方向），毕业于华中师范大学语言与语言教育研究中心，师从李宇明教授，博士论文围绕儿童语料库数字生态系统展开研究。期间赴比利时鲁汶大学联合培养，合作导师为Geert Brône教授，研究方向为人机交互、多模态话语分析。目前重点关注儿童语料库建设、多模态视角下的儿童与语言智能产品交互、儿童语言发展与教育。",
       "hero.focus.nlp": "自然语言处理",
       "hero.focus.hci": "人机交互",
       "hero.focus.child": "儿童语言教育",
@@ -54,13 +54,13 @@
         "围绕儿童语言智能产品交互，构建儿童中心的教育对话系统评估框架，并开发 ExploraTutor 儿童探索式对话数据集。",
       "research.4.title": "人机交互与多模态话语分析",
       "research.4.desc":
-        "分析儿童、成人与社交机器人三方互动中的立场建构、情境适应与主体间协同，并延伸至国际中文教育数字化研究。",
+        "分析儿童、成人与社交机器人三方互动中的立场建构、情境适应与主体间协同。",
       "platforms.title": "平台开发",
       "platforms.intro":
         "围绕儿童语料库数字生态系统建设，开发面向多模态语料管理、智能标注、知识图谱构建与自然语言问答的研究平台。",
       "platform.1.tag": "多模态语料平台",
       "platform.1.title": "CorpusFlow 多模态语料标注与管理平台",
-      "platform.1.meta": "ELAN兼容 · AI辅助 · 可视化检索分析 · 团队协作",
+      "platform.1.meta": "ELAN兼容 · AI辅助 · 可视化检索分析",
       "platform.1.desc":
         "平台定位为多模态研究的智能基础设施，整合项目管理、资源管理、标注工具、检索统计、团队协作和社区论坛，支持研究者在同一工作流中完成多模态数据管理、AI辅助标注与分析、原位分析与协同讨论。",
       "platform.1.features.aria": "CorpusFlow 核心功能",
@@ -181,7 +181,7 @@
       "pub.1.desc":
         "基于家庭访谈和学前儿童家庭实证调查，构建智能机器人儿童语言交互能力评价体系，提出面向未来儿童机器人的设计原则。",
       "pub.2.title": "ExploraTutor: 融合多元教育理论的儿童启发式对话数据集",
-      "pub.2.venue": "中文信息学报 · 北大核心 / CSCD / CCF-T1",
+      "pub.2.venue": "中文信息学报 · CSCD / CCF-T1",
       "pub.2.desc":
         "提出“理论-实践-数据-模型”的儿童启发式对话赋能路径，构建融合支架理论、探究式学习与图式理论的数据集。",
       "pub.3.title": "儿童智能产品“使用说明”调查",
@@ -249,7 +249,7 @@
       "nav.contact": "Contact",
       "lang.aria": "Language switcher",
       "hero.lead":
-        "PhD in Literature (Linguistics and Applied Linguistics), graduated from the Research Center for Language and Language Education at Central China Normal University, under the supervision of Professor Li Yuming. The doctoral dissertation focused on research concerning digital ecosystems for child language corpora. During this period, I pursued joint training at KU Leuven, Belgium, with Professor Geert Brône as the collaborating supervisor, researching human-computer interaction and multimodal discourse analysis. Current research interests include the construction of child language corpora, child interaction with intelligent language products from a multimodal perspective, and child language development and education. I obtained a Master's degree in Teaching Chinese as a Second Language from Beijing Normal University, under the supervision of Professor Yang Quan, with research interests in computational linguistics, corpus linguistics, and computer-assisted language teaching. Before this, I earned a Bachelor of Arts degree in Teaching Chinese to Speakers of Other Languages from Nanjing Normal University.",
+        "I am a lecturer (tenure-track associate professor) at the School of Humanities and Arts, China University of Mining and Technology. I hold a PhD in Literature (Linguistics and Applied Linguistics) from the Research Center for Language and Language Education at Central China Normal University, where I studied under Professor Li Yuming. My doctoral dissertation focused on digital ecosystems for child language corpora. During my doctoral studies, I pursued joint training at KU Leuven, Belgium, with Professor Geert Brône as my collaborating supervisor, researching human-computer interaction and multimodal discourse analysis. My current research focuses on child language corpus construction, children's interactions with intelligent language products from a multimodal perspective, and child language development and education.",
       "hero.focus.nlp": "Natural Language Processing",
       "hero.focus.hci": "Human-Computer Interaction",
       "hero.focus.child": "Child Language Education",
@@ -289,7 +289,7 @@
         "Studies interaction with child language AI products, develops a child-centered evaluation framework for educational dialogue systems, and builds the ExploraTutor exploratory dialogue dataset for children.",
       "research.4.title": "HCI and Multimodal Discourse Analysis",
       "research.4.desc":
-        "Analyzes stance construction, situational adaptation, and intersubjectivity in triadic interactions among children, adults, and social robots, extending to digital research in international Chinese language education.",
+        "Analyzes stance construction, situational adaptation, and intersubjective coordination in triadic interactions among children, adults, and social robots.",
       "platforms.title": "Platform Development",
       "platforms.intro":
         "Develops research platforms for multimodal corpus management, intelligent annotation, knowledge graph construction, and natural-language Q&A as part of a digital ecosystem for child corpora.",
